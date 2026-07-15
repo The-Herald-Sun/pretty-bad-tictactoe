@@ -152,8 +152,7 @@ def main():
                     best_child = child
             current_state = best_child
         else:
-            player_input = input("Enter x,y: ")
-            x, y = [int(v) for v in player_input.split(" ")]
+            x, y = [int(v) for v in input("Enter x,y: ").split(" ")]
             new_board = deepcopy(current_state.board)
             new_board[x][y] = 1
             for child in current_state.children:
