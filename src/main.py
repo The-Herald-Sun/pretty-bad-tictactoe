@@ -139,9 +139,10 @@ def main():
 
     current_state = root
     print(root.turn)
+    print("Root Leaf Score:", root.leaf_score)
     print(root.children[0].turn)
 
-    # return
+    return
     while True:
         print(current_state, "\n")
         # print(current_state.turn % 2)
